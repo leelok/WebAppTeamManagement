@@ -1,0 +1,24 @@
+# Backend
+backend/target/
+backend/.idea/
+backend/*.iml
+backend/.classpath
+backend/.project
+backend/.settings/
+backend/bin/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/.DS_Store
+frontend/*.local
+
+# General
+.env
+.env.local
+*.log
+*.swp
+*.swo
+*~
+.DS_Store
